@@ -1,0 +1,18 @@
+{
+  "uid": "",
+  "auth_token": "",
+  "session_id": "",
+  "user_agent": "Mozilla/5.0",
+  "bot": {
+    "poll_min": 5.0,
+    "poll_max": 8.0,
+    "welcome_comment": true,
+    "welcome_template": "🎉 {name}さんが入室しました！\n🎂 年齢: {age}\n📝 自己紹介: {comment}\n👍 いいね: {liked}\n🕐 最終ログイン: {login}\n⚠️ 警告数: {warning}回\n🚫 ペナルティ: {penalty}",
+    "welcome_cooldown_min": 30,
+    "auto_speaker": true,
+    "speaker_skip_penalty": true,
+    "speaker_max_warnings": 3,
+    "blocklist": [],
+    "auto_kick_blocklist": false
+  }
+}

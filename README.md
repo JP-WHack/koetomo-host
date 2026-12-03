@@ -1,6 +1,6 @@
 # koetomo-host
 
-> ターミナルだけで回す、声ともルームのホスト業務。
+> 声ともルームの運営を、ターミナル一枚で完結させるホストツール。
 
 `Python`&nbsp;&nbsp;`CLI`&nbsp;&nbsp;`MIT`
 
